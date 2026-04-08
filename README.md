@@ -135,7 +135,7 @@ Este projeto é licenciado sob a MIT License - veja o arquivo LICENSE para detal
 
 ## 📧 Contato
 
-Desenvolvido por [Seu Nome] - devdog@example.com
+Desenvolvido por [Marco Favero] 
 
 ---
 
